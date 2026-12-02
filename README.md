@@ -96,7 +96,7 @@ Ao executar `scripts/questao1.R`, os seguintes arquivos são criados automaticam
 
 | Integrante | Matrícula | Contribuições |
 | :--- | :--- | :--- |
-| **Noah Martins** *(ajustar se necessário)* | `582416` | Setup do repositório, cálculo do parâmetro base ($p$), Questão 1 (teoria e código R) e estruturação do `README.md`. |
+| **Noah Martins** *(ajustar se necessário)* | `582280` | Setup do repositório, cálculo do parâmetro base ($p$), Questão 1 (teoria e código R) e estruturação do `README.md`. |
 | *Integrante 2* | `XXXXXX` | *A definir (ex.: Questão 2 — Aproximação de Poisson)* |
 | *Integrante 3* | `XXXXXX` | *A definir (ex.: Questão 3 — Box-Muller e Normal)* |
 | *Integrante 4 (opcional)* | `XXXXXX` | *A definir (ex.: Questão 4 — Correlação e Regressão / Relatório PDF)* |
